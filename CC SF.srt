@@ -1,0 +1,1124 @@
+﻿1
+00:00:00,000 --> 00:00:00,333
+
+
+2
+00:00:00,333 --> 00:00:06,766
+Hey everyone, so today's video is a combination of a couple things. Number one, we're
+
+3
+00:00:06,766 --> 00:00:12,832
+gonna jump into codex Because there's a few things I wanted to show you about it because I've just started getting into it as
+
+4
+00:00:12,833 --> 00:00:12,866
+
+
+5
+00:00:12,866 --> 00:00:18,866
+well I've been thinking a little bit more gosh, I really need to download get in there and start messing around so I did And there's a
+
+6
+00:00:18,866 --> 00:00:25,032
+couple fun things that I found that I'm excited to continue to explore. Second thing we are going to
+
+7
+00:00:25,033 --> 00:00:25,066
+
+
+8
+00:00:25,066 --> 00:00:32,899
+build out an app that will help me take my newest obsession, which is spreadsheets
+
+9
+00:00:32,900 --> 00:00:32,933
+
+
+10
+00:00:32,933 --> 00:00:38,999
+and animate them for games and experiences. So I saw a video I decided this is what I'm doing and
+
+11
+00:00:39,000 --> 00:00:45,266
+apparently that's where I'm at. So if you guys are ready to explore both of those things with me, we should
+
+12
+00:00:45,266 --> 00:00:45,666
+
+
+13
+00:00:45,666 --> 00:00:51,532
+go do that. All right, that's why let's kick things off here
+
+14
+00:00:51,533 --> 00:00:51,733
+
+
+15
+00:00:51,733 --> 00:00:57,966
+in Codex. Now this is the first time I've done a video with Codex and I've just kind of dove in to
+
+16
+00:00:57,966 --> 00:00:57,999
+
+
+17
+00:00:58,000 --> 00:01:04,633
+get a little bit better at it. I've actually installed Codex on my Windows machine
+
+18
+00:01:04,633 --> 00:01:04,866
+
+
+19
+00:01:04,866 --> 00:01:10,932
+here and I'm using that version, not the online version, or the web version if you will. So just to
+
+20
+00:01:10,933 --> 00:01:16,999
+kind of give you some context as to where we are. Codex, if you've ever used Cloud Codex
+
+21
+00:01:17,000 --> 00:01:17,033
+
+
+22
+00:01:17,033 --> 00:01:23,066
+is very similar. Their co-work feature is very similar. If
+
+23
+00:01:23,066 --> 00:01:23,099
+
+
+24
+00:01:23,100 --> 00:01:29,133
+you have Cloud Code installed on your machine as well, it will look very similar, just
+
+25
+00:01:29,133 --> 00:01:35,533
+less orange. In the actual UI UX. Number one, as we get in here,
+
+26
+00:01:35,533 --> 00:01:35,699
+
+
+27
+00:01:35,700 --> 00:01:42,066
+I want to just point out a few things before we get started here on today's session. So in the left-hand side, we've got new chat,
+
+28
+00:01:42,066 --> 00:01:48,199
+searching, you can schedule different things, you can add plugins and skills. And then we've got our projects,
+
+29
+00:01:48,200 --> 00:01:54,300
+right? So I've got an AI healthcare project that I'm working on. I've got some game assets
+
+30
+00:01:54,300 --> 00:02:00,333
+that I've messed around with. And as you can see, the cupboard is bare. I have not had a
+
+31
+00:02:00,333 --> 00:02:00,366
+
+
+32
+00:02:00,366 --> 00:02:06,299
+chance to do a ton with codex. I've actually been putting off getting into codex
+
+33
+00:02:06,300 --> 00:02:06,733
+
+
+34
+00:02:06,733 --> 00:02:12,766
+because the thought of learning another tool was overwhelming
+
+35
+00:02:12,766 --> 00:02:12,799
+
+
+36
+00:02:12,800 --> 00:02:19,200
+that I had to really prepare myself for this. Good news is that once I did it, I was so thankful
+
+37
+00:02:19,200 --> 00:02:19,233
+
+
+38
+00:02:19,233 --> 00:02:25,233
+that I did and it went really smooth. Now what we see here is that we've
+
+39
+00:02:25,233 --> 00:02:25,266
+
+
+40
+00:02:25,266 --> 00:02:31,266
+got this same project is just a fault and set out, but I want to create a new one. But there's one thing I want to point
+
+41
+00:02:31,266 --> 00:02:31,299
+
+
+42
+00:02:31,300 --> 00:02:37,500
+out here real quick. Codex, obviously open AI, right, does Codex and Chad Gpt, Chad
+
+43
+00:02:37,500 --> 00:02:37,533
+
+
+44
+00:02:37,533 --> 00:02:43,633
+Gpt usage works a little bit different. So when you're in Chad Gpt, it seems like you can go on forever.
+
+45
+00:02:43,633 --> 00:02:49,733
+But in Codex, you, you can't. And
+
+46
+00:02:49,733 --> 00:02:56,033
+what we see in our profile is the usage remaining. And then we, it tells us the day, tells us the weekly
+
+47
+00:02:56,033 --> 00:02:56,066
+
+
+48
+00:02:56,066 --> 00:03:02,232
+usage we have remaining, doing pretty good. But we also have down here what's called
+
+49
+00:03:02,233 --> 00:03:08,299
+a banked reset. This is unique as far as I can tell to codex. In
+
+50
+00:03:08,300 --> 00:03:08,333
+
+
+51
+00:03:08,333 --> 00:03:14,533
+that it, you can clear both your five hour and your weekly at the exact
+
+52
+00:03:14,533 --> 00:03:14,866
+
+
+53
+00:03:14,866 --> 00:03:20,866
+moment when you need them. See if you have this available. Now another thing we can do is we can
+
+54
+00:03:20,866 --> 00:03:26,866
+use settings. And inside of our settings here, we can see quite a bit. You can set your work
+
+55
+00:03:26,866 --> 00:03:26,899
+
+
+56
+00:03:26,900 --> 00:03:33,133
+mode for coding for every day work. I've set mine for coding because that's typically what
+
+57
+00:03:33,133 --> 00:03:39,166
+I do. And then we also have an option here called full access. And what that does is that
+
+58
+00:03:39,166 --> 00:03:45,566
+if it runs with full access, it can edit any file on your computer and run commands with
+
+59
+00:03:45,566 --> 00:03:45,899
+
+
+60
+00:03:45,900 --> 00:03:51,633
+network without your approval. I am still playing around with this. I don't turn it on all
+
+61
+00:03:51,633 --> 00:03:52,266
+
+
+62
+00:03:52,266 --> 00:03:58,299
+the time because I really want to limit what I'm letting it do. Just because
+
+63
+00:03:58,300 --> 00:03:58,666
+
+
+64
+00:03:58,666 --> 00:04:04,866
+I am a little, I'm a little weary. I'll have to maybe explore that a little bit more. Now a couple
+
+65
+00:04:04,866 --> 00:04:05,332
+
+
+66
+00:04:05,333 --> 00:04:11,699
+of the things here that are unique and full transparency. I haven't had a chance to explore them a whole lot. But there's
+
+67
+00:04:11,700 --> 00:04:17,766
+one here called pets and we can create pets, we can wake pets up. I'm
+
+68
+00:04:17,766 --> 00:04:24,066
+very curious as to what this might do as a
+
+69
+00:04:24,066 --> 00:04:24,099
+
+
+70
+00:04:24,100 --> 00:04:30,166
+Gen X or early on in Windows. We had the wizard. We had the clip. I had
+
+71
+00:04:30,166 --> 00:04:36,199
+a clip. The paper clip. So a couple interesting things. If they do cool stuff, I'll definitely do a video on it.
+
+72
+00:04:36,200 --> 00:04:36,233
+
+
+73
+00:04:36,233 --> 00:04:42,233
+Now we're back at the beginning. So in this case what I'm going to do is come down here to
+
+74
+00:04:42,233 --> 00:04:42,266
+
+
+75
+00:04:42,266 --> 00:04:47,466
+my projects. And I'm going to use this little icon here. And we're going to create a project.
+
+76
+00:04:47,466 --> 00:04:48,632
+
+
+77
+00:04:48,633 --> 00:04:54,866
+I'm just going to run it local on files here. You can connect to other repositories.
+
+78
+00:04:54,866 --> 00:04:55,166
+
+
+79
+00:04:55,166 --> 00:05:01,332
+We've talked about other repositories like GitHub before. I'm not doing that right now. I'm just keeping everything
+
+80
+00:05:01,333 --> 00:05:07,433
+local so that it talks back and forth. And what's great is that it saves everything in
+
+81
+00:05:07,433 --> 00:05:07,466
+
+
+82
+00:05:07,466 --> 00:05:13,566
+that local folder for me. So I can just go in there and see it. And then also anything I put in that local
+
+83
+00:05:13,566 --> 00:05:13,599
+
+
+84
+00:05:13,600 --> 00:05:19,600
+folder. It'll it'll it'll have access to. So I'm going to pick out my project.
+
+85
+00:05:19,600 --> 00:05:20,366
+
+
+86
+00:05:20,366 --> 00:05:26,599
+Most of my videos are about things that clients or I've been doing in my full-time gigs. This
+
+87
+00:05:26,600 --> 00:05:33,033
+one is not. This is pure, um, pure destiny, just looking for something to do in this particular
+
+88
+00:05:33,033 --> 00:05:33,066
+
+
+89
+00:05:33,066 --> 00:05:38,732
+case. So I'm going to go ahead and, uh, choose this. Sprite forage folder.
+
+90
+00:05:38,733 --> 00:05:40,999
+
+
+91
+00:05:41,000 --> 00:05:47,033
+Now I am going to leave this setting here. Ask for approval. So if it does have
+
+92
+00:05:47,033 --> 00:05:47,066
+
+
+93
+00:05:47,066 --> 00:05:53,099
+to access anything in on my computer. It's going to check with me first so that I can choose whether or
+
+94
+00:05:53,100 --> 00:05:59,666
+not to enable that. And for this one here, I am going to create
+
+95
+00:05:59,666 --> 00:05:59,699
+
+
+96
+00:05:59,700 --> 00:06:05,533
+a Sprite sheet animator, essentially. I think that's
+
+97
+00:06:05,533 --> 00:06:05,833
+
+
+98
+00:06:05,833 --> 00:06:12,066
+what it's called. Honestly, I don't know. I'm not familiar with the terminology. All I know is I watched
+
+99
+00:06:12,066 --> 00:06:12,099
+
+
+100
+00:06:12,100 --> 00:06:18,233
+a video of somebody creating 2D Sprites like old video games that I used to like. And
+
+101
+00:06:18,233 --> 00:06:24,066
+all of a sudden I was inspired/obsessed with trying to figure out how to do
+
+102
+00:06:24,066 --> 00:06:25,032
+
+
+103
+00:06:25,033 --> 00:06:31,166
+that on my own. So that's what we're doing today. And I'm just going to give it a real brief bit
+
+104
+00:06:31,166 --> 00:06:31,566
+
+
+105
+00:06:31,566 --> 00:06:37,766
+of instructions. I would like to create a Sprite
+
+106
+00:06:37,766 --> 00:06:38,166
+
+
+107
+00:06:38,166 --> 00:06:44,232
+sheet editor where I can upload a
+
+108
+00:06:44,233 --> 00:06:44,266
+
+
+109
+00:06:44,266 --> 00:06:50,499
+Sprite sheet and it turns it
+
+110
+00:06:50,500 --> 00:06:50,800
+
+
+111
+00:06:50,800 --> 00:06:55,600
+into an animation for me. And that's what
+
+112
+00:06:55,600 --> 00:06:57,100
+
+
+113
+00:06:57,100 --> 00:07:02,533
+we're going to start off with. Now I know there's tools out there that probably
+
+114
+00:07:02,533 --> 00:07:03,233
+
+
+115
+00:07:03,233 --> 00:07:09,299
+do this, but, um, but I'm, that's not who I am. That's not, that's not what we do
+
+116
+00:07:09,300 --> 00:07:15,300
+here anymore. We build our own stuff. Even if it takes longer and it might or might not take longer, I don't know. I just
+
+117
+00:07:15,300 --> 00:07:15,333
+
+
+118
+00:07:15,333 --> 00:07:21,933
+like it because it gives me control over things. A couple things inside the folder that I have include
+
+119
+00:07:21,933 --> 00:07:27,933
+some existing Sprites that I've created. Now creating Sprites is a whole, another thing
+
+120
+00:07:27,933 --> 00:07:34,233
+creating Sprite sheets, I guess, in this case, is a whole, another video that you can go out and you can look and you can find.
+
+121
+00:07:34,233 --> 00:07:34,266
+
+
+122
+00:07:34,266 --> 00:07:40,466
+I actually found some that worked just fine in Adobe Stock. So
+
+123
+00:07:40,466 --> 00:07:40,499
+
+
+124
+00:07:40,500 --> 00:07:46,666
+I cheated a little bit, I had to, I had to mess with them, but I cheated a little bit to make it work. Okay, it says here
+
+125
+00:07:46,666 --> 00:07:52,632
+that the folder just has Sprite images right now, no app scaffold or get repo. I'm going to make
+
+126
+00:07:52,633 --> 00:07:52,866
+
+
+127
+00:07:52,866 --> 00:07:59,832
+a self-contained browser editor, so that we can open it directly and it needs my permission.
+
+128
+00:07:59,833 --> 00:07:59,966
+
+
+129
+00:07:59,966 --> 00:08:06,032
+So here I got a little notification on one of my other monitors, also it says awaiting approval. So I'm going
+
+130
+00:08:06,033 --> 00:08:12,699
+to come down and say, yeah, let's go ahead and move forward. There
+
+131
+00:08:12,700 --> 00:08:18,366
+
+
+132
+00:08:18,366 --> 00:08:23,999
+we go. So a lot happened in just a little bit of time,
+
+133
+00:08:24,000 --> 00:08:25,433
+
+
+134
+00:08:25,433 --> 00:08:31,633
+and mainly what we're seeing here is that codex went in and
+
+135
+00:08:31,633 --> 00:08:37,699
+it created from scratch, the three files that we needed in this case,
+
+136
+00:08:37,700 --> 00:08:37,733
+
+
+137
+00:08:37,733 --> 00:08:43,733
+the index file, the app.js, the JavaScript file, and the styles, the CSS script
+
+138
+00:08:43,733 --> 00:08:44,199
+
+
+139
+00:08:44,200 --> 00:08:50,333
+as well. It created all these pieces. They are
+
+140
+00:08:50,333 --> 00:08:56,633
+now located in the folder that we created for this.
+
+141
+00:08:56,633 --> 00:08:57,199
+
+
+142
+00:08:57,200 --> 00:09:03,233
+Now I'm going to open up this folder here. You can see I've got some chickens, but here's our JavaScript file,
+
+143
+00:09:03,233 --> 00:09:03,466
+
+
+144
+00:09:03,466 --> 00:09:09,632
+here's our index file, and here is our styles. Now I let it sort of
+
+145
+00:09:09,633 --> 00:09:09,666
+
+
+146
+00:09:09,666 --> 00:09:15,599
+roll with kind of coming up with most of this itself. And this is
+
+147
+00:09:15,600 --> 00:09:16,033
+
+
+148
+00:09:16,033 --> 00:09:22,099
+just the HTML, it's just a preview, it's not, doesn't have any of the effects or anything going on. But it looks like we're going
+
+149
+00:09:22,100 --> 00:09:22,133
+
+
+150
+00:09:22,133 --> 00:09:28,133
+to be able to upload this sheet, identify how many frames, here's one of the samples,
+
+151
+00:09:28,133 --> 00:09:33,666
+our blue lightning sample. But it looks like we can add any of our samples inside of there that I have, including the
+
+152
+00:09:33,666 --> 00:09:34,566
+
+
+153
+00:09:34,566 --> 00:09:40,699
+chicken. We can set how many columns, how many rows we have on our sprite,
+
+154
+00:09:40,700 --> 00:09:46,933
+and then depending on that, the complexity of your animation increases decreases. We can say exactly how
+
+155
+00:09:46,933 --> 00:09:53,099
+many frames we want. Tell it how fast we want it to play back. We have our frames per second,
+
+156
+00:09:53,100 --> 00:09:53,733
+
+
+157
+00:09:53,733 --> 00:09:59,933
+the scale at which we want to do. We can download the current PNG or as a web M. Now we'll
+
+158
+00:09:59,933 --> 00:09:59,966
+
+
+159
+00:09:59,966 --> 00:10:05,966
+want to mess with that a little bit because I kind of want to set it up. So that it will
+
+160
+00:10:05,966 --> 00:10:06,966
+
+
+161
+00:10:06,966 --> 00:10:12,999
+be usable in other games that I build. And typically
+
+162
+00:10:13,000 --> 00:10:13,366
+
+
+163
+00:10:13,366 --> 00:10:19,366
+those are all done in the HTML5 as well. So let's give
+
+164
+00:10:19,366 --> 00:10:24,866
+this a shot and see what it looks like. Let's open it up here in the browser. The browser bit here
+
+165
+00:10:24,866 --> 00:10:26,066
+
+
+166
+00:10:26,066 --> 00:10:32,232
+and we can see. There it is. We've got our sample sheet, the blue lightning. It shows
+
+167
+00:10:32,233 --> 00:10:38,499
+the lightning going through. I've got a lot going on here though, think. I don't
+
+168
+00:10:38,500 --> 00:10:38,533
+
+
+169
+00:10:38,533 --> 00:10:44,566
+have a real big screen real estate for this one here. I don't have a lot of screen real
+
+170
+00:10:44,566 --> 00:10:50,632
+estate here to really see what's going on. So I'm going to open it up
+
+171
+00:10:50,633 --> 00:10:55,166
+in our piece here. And
+
+172
+00:10:55,166 --> 00:10:56,699
+
+
+173
+00:10:56,700 --> 00:11:02,800
+as you can see, sprite forge has been born. We can
+
+174
+00:11:02,800 --> 00:11:02,833
+
+
+175
+00:11:02,833 --> 00:11:08,933
+take a look. There's our animated chicken. So it's doing all kinds of weird stuff. Like it's
+
+176
+00:11:08,933 --> 00:11:15,066
+doing this whole thing. And we need to be able to see more of the visuals
+
+177
+00:11:15,066 --> 00:11:15,099
+
+
+178
+00:11:15,100 --> 00:11:22,033
+because we have four columns. And we have the re-rose.
+
+179
+00:11:22,033 --> 00:11:22,299
+
+
+180
+00:11:22,300 --> 00:11:28,866
+Look at that. The chicken is walking. And based on what
+
+181
+00:11:28,866 --> 00:11:28,899
+
+
+182
+00:11:28,900 --> 00:11:34,433
+we had there in our folder, the sprite
+
+183
+00:11:34,433 --> 00:11:34,933
+
+
+184
+00:11:34,933 --> 00:11:41,266
+forge folder, you can see that I made everything to have three rows and four columns.
+
+185
+00:11:41,266 --> 00:11:41,432
+
+
+186
+00:11:41,433 --> 00:11:47,833
+There are all kinds of resources out there to make the best possible sprite sheets. I chose
+
+187
+00:11:47,833 --> 00:11:47,866
+
+
+188
+00:11:47,866 --> 00:11:53,232
+12 different frames if you will. And you can
+
+189
+00:11:53,233 --> 00:11:53,966
+
+
+190
+00:11:53,966 --> 00:12:00,066
+do less. You can do more. But I now have a tool that I'm going to use.
+
+191
+00:12:00,066 --> 00:12:00,099
+
+
+192
+00:12:00,100 --> 00:12:06,533
+I have my 12 frames here. And I have a tool that shows my walking chicken.
+
+193
+00:12:06,533 --> 00:12:06,566
+
+
+194
+00:12:06,566 --> 00:12:12,699
+We've got our cloud of smoke, same thing though. So we're going to change this to four and
+
+195
+00:12:12,700 --> 00:12:19,166
+change this to three. Obviously, my UI needs to be adjusted. Because for whatever
+
+196
+00:12:19,166 --> 00:12:19,199
+
+
+197
+00:12:19,200 --> 00:12:25,566
+reason, it starts off hidden. A couple of things we're going to want to do. We want
+
+198
+00:12:25,566 --> 00:12:25,699
+
+
+199
+00:12:25,700 --> 00:12:31,433
+to start with the example files.
+
+200
+00:12:31,433 --> 00:12:32,066
+
+
+201
+00:12:32,066 --> 00:12:38,899
+And set column to four
+
+202
+00:12:38,900 --> 00:12:39,266
+
+
+203
+00:12:39,266 --> 00:12:44,599
+and set column to four
+
+204
+00:12:44,600 --> 00:12:45,366
+
+
+205
+00:12:45,366 --> 00:12:51,399
+and row to three. To three.
+
+206
+00:12:51,400 --> 00:12:54,000
+
+
+207
+00:12:54,000 --> 00:13:00,266
+To fault settings. When we start with
+
+208
+00:13:00,266 --> 00:13:01,032
+
+
+209
+00:13:01,033 --> 00:13:07,199
+five columns, there is an
+
+210
+00:13:07,200 --> 00:13:07,233
+
+
+211
+00:13:07,233 --> 00:13:14,933
+overlap of the preview
+
+212
+00:13:14,933 --> 00:13:16,766
+
+
+213
+00:13:16,766 --> 00:13:24,832
+with the UI. Fix both leaves.
+
+214
+00:13:24,833 --> 00:13:25,433
+
+
+215
+00:13:25,433 --> 00:13:31,366
+Also, I need an output option for
+
+216
+00:13:31,366 --> 00:13:31,666
+
+
+217
+00:13:31,666 --> 00:13:38,599
+web. I will be using
+
+218
+00:13:38,600 --> 00:13:39,400
+
+
+219
+00:13:39,400 --> 00:13:45,900
+these primarily for
+
+220
+00:13:45,900 --> 00:13:45,933
+
+
+221
+00:13:45,933 --> 00:13:52,199
+five coded aims and experiences. Let's
+
+222
+00:13:52,200 --> 00:13:54,200
+
+
+223
+00:13:54,200 --> 00:14:00,333
+give it a shot to improve upon what it's doing. At
+
+224
+00:14:00,333 --> 00:14:07,166
+some point, I think we could probably get away with telling it to maybe auto-analyze.
+
+225
+00:14:07,166 --> 00:14:07,199
+
+
+226
+00:14:07,200 --> 00:14:12,500
+To see how many columns and rows we've got.
+
+227
+00:14:12,500 --> 00:14:13,866
+
+
+228
+00:14:13,866 --> 00:14:19,966
+So, it looks like it's working on our four by three, tighten the preview sizing, tighten the preview
+
+229
+00:14:19,966 --> 00:14:19,999
+
+
+230
+00:14:20,000 --> 00:14:26,166
+sizing. And at a web-friendly export codex is also using command line interface
+
+231
+00:14:26,166 --> 00:14:32,499
+for some of these things. And I am unfamiliar with command line interface.
+
+232
+00:14:32,500 --> 00:14:33,433
+
+
+233
+00:14:33,433 --> 00:14:39,799
+Specifics. I know some general ones that I learned years ago. I spend a lot of time doing
+
+234
+00:14:39,800 --> 00:14:39,833
+
+
+235
+00:14:39,833 --> 00:14:45,966
+searches to make sure that the things it's asking to do. I understand that way
+
+236
+00:14:45,966 --> 00:14:46,566
+
+
+237
+00:14:46,566 --> 00:14:52,799
+I'm not just blindly giving it permission to do all the things. Okay, so we see our preview
+
+238
+00:14:52,800 --> 00:14:52,833
+
+
+239
+00:14:52,833 --> 00:14:59,533
+has improved. Here's our blue lightning. We have some horizontal overflow
+
+240
+00:14:59,533 --> 00:14:59,566
+
+
+241
+00:14:59,566 --> 00:15:05,766
+still going on. Okay, no horizontal scroll, which I love. I am not a
+
+242
+00:15:05,766 --> 00:15:06,032
+
+
+243
+00:15:06,033 --> 00:15:12,133
+fan of scroll bars at all. Now it's going to think really hard about how to fix
+
+244
+00:15:12,133 --> 00:15:18,399
+this canvas issue in our workspace so that art chicken doesn't
+
+245
+00:15:18,400 --> 00:15:18,433
+
+
+246
+00:15:18,433 --> 00:15:24,699
+get lost behind the UI. There we are. So things have changed for the better.
+
+247
+00:15:24,700 --> 00:15:30,433
+We now have access to all of the pieces. The layout is good to go.
+
+248
+00:15:30,433 --> 00:15:30,766
+
+
+249
+00:15:30,766 --> 00:15:36,799
+Last thing it's looking at now is how do we export it for web? And
+
+250
+00:15:36,800 --> 00:15:36,833
+
+
+251
+00:15:36,833 --> 00:15:41,133
+that was the last piece right now. I've got that here, download web HTML,
+
+252
+00:15:41,133 --> 00:15:43,666
+
+
+253
+00:15:43,666 --> 00:15:49,566
+and here is our result. So lookin'
+
+254
+00:15:49,566 --> 00:15:50,599
+
+
+255
+00:15:50,600 --> 00:15:56,733
+good and all in all working inside a
+
+256
+00:15:56,733 --> 00:16:02,999
+codex. I like it. I like it a lot. I like the compactness of it. I think that it just seems cleaner.
+
+257
+00:16:03,000 --> 00:16:03,233
+
+
+258
+00:16:03,233 --> 00:16:09,266
+It's just easier to use. I'm curious to see now that I'm using it. How many times it asked
+
+259
+00:16:09,266 --> 00:16:09,299
+
+
+260
+00:16:09,300 --> 00:16:15,433
+me to reset or it has to. I run out of time or run out of usage credits. So, lots of
+
+261
+00:16:15,433 --> 00:16:21,299
+cool stuff there. I now have a, um, I now have a sprite
+
+262
+00:16:21,300 --> 00:16:21,433
+
+
+263
+00:16:21,433 --> 00:16:27,966
+forge to upload sheets and create my sprites. I will definitely
+
+264
+00:16:27,966 --> 00:16:27,999
+
+
+265
+00:16:28,000 --> 00:16:34,066
+play around with that a little bit more, but as you can see here, we were able to get into codex, and we were able to
+
+266
+00:16:34,066 --> 00:16:34,099
+
+
+267
+00:16:34,100 --> 00:16:40,200
+create and sort of just get started, maybe scratch the surface of what
+
+268
+00:16:40,200 --> 00:16:46,300
+codex is, how it functions. You guys see some value there, and you give it a try in your next
+
+269
+00:16:46,300 --> 00:16:46,333
+
+
+270
+00:16:46,333 --> 00:16:52,399
+project. And that my friends is everything for today. So a couple of different
+
+271
+00:16:52,400 --> 00:16:53,066
+
+
+272
+00:16:53,066 --> 00:16:59,166
+things, a little bit of stuff going on, right? So I hope that you guys got a little bit of information. I would love to hear about you
+
+273
+00:16:59,166 --> 00:17:05,299
+getting into codex and some of the things that you discover. And if you saw something that you're like, "Oh, Dester, you really need to know that?"
+
+274
+00:17:05,300 --> 00:17:11,366
+I mean, now, drop it in the comments. Throw us a like, hit that bell so you know when the next video comes up. And we got the
+
+275
+00:17:11,366 --> 00:17:11,399
+
+
+276
+00:17:11,400 --> 00:17:17,433
+summer off, but there are going to be some times here coming in the fall. Where we are going to be out in
+
+277
+00:17:17,433 --> 00:17:17,466
+
+
+278
+00:17:17,466 --> 00:17:23,532
+about Jeff and myself, we'll be at some events together. Hopefully we can see you there. We'll be doing some live recording. So if you got
+
+279
+00:17:23,533 --> 00:17:29,733
+something fun to talk about, let us know. And we'll see if we can't maybe make that a reality as well. So until next time, everybody
+
+280
+00:17:29,733 --> 00:17:29,933
+
+
+281
+00:17:29,933 --> 00:17:33,066
+stay safe. Have fun and we'll see you.
+

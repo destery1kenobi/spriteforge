@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SpriteForge</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace">
+        <header class="topbar">
+          <div>
+            <h1>SpriteForge</h1>
+            <p id="sheetMeta">Load a sprite sheet to preview it as an animation.</p>
+          </div>
+          <label class="upload-button">
+            <input id="fileInput" type="file" accept="image/png,image/jpeg,image/webp,image/gif">
+            <span>Upload Sheet</span>
+          </label>
+        </header>
+
+        <div class="canvas-zone">
+          <div class="preview-stage">
+            <canvas id="previewCanvas" width="512" height="512"></canvas>
+          </div>
+          <div id="emptyState" class="empty-state">
+            <strong>Drop a sprite sheet here</strong>
+            <span>or use the upload button to start animating.</span>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-head">
+            <span>Frames</span>
+            <span id="frameCount">0 frames</span>
+          </div>
+          <div id="frames" class="frames" aria-label="Extracted animation frames"></div>
+        </div>
+      </section>
+
+      <aside class="controls" aria-label="Animation controls">
+        <section class="panel">
+          <h2>Sheet</h2>
+          <label>
+            <span>Sample</span>
+            <select id="sampleSheet">
+              <option value="Blue Lightning.png">Blue Lightning</option>
+              <option value="Chicken.png">Chicken</option>
+              <option value="Cloud Smoke .png">Cloud Smoke</option>
+              <option value="Explosion.png">Explosion</option>
+              <option value="Fireball.png">Fireball</option>
+              <option value="Yellow Lightning.png">Yellow Lightning</option>
+            </select>
+          </label>
+          <label>
+            <span>Columns</span>
+            <input id="columns" type="number" min="1" max="64" value="4">
+          </label>
+          <label>
+            <span>Rows</span>
+            <input id="rows" type="number" min="1" max="64" value="3">
+          </label>
+          <label>
+            <span>Start frame</span>
+            <input id="startFrame" type="number" min="1" value="1">
+          </label>
+          <label>
+            <span>Frame count</span>
+            <input id="totalFrames" type="number" min="1" value="12">
+          </label>
+        </section>
+
+        <section class="panel">
+          <h2>Trim</h2>
+          <label>
+            <span>Offset X</span>
+            <input id="offsetX" type="number" min="0" value="0">
+          </label>
+          <label>
+            <span>Offset Y</span>
+            <input id="offsetY" type="number" min="0" value="0">
+          </label>
+          <label>
+            <span>Gap X</span>
+            <input id="gapX" type="number" min="0" value="0">
+          </label>
+          <label>
+            <span>Gap Y</span>
+            <input id="gapY" type="number" min="0" value="0">
+          </label>
+        </section>
+
+        <section class="panel">
+          <h2>Playback</h2>
+          <label>
+            <span>FPS</span>
+            <input id="fps" type="range" min="1" max="30" value="12">
+            <b id="fpsValue">12</b>
+          </label>
+          <label>
+            <span>Scale</span>
+            <input id="scale" type="range" min="1" max="6" value="2">
+            <b id="scaleValue">2x</b>
+          </label>
+          <label class="check-row">
+            <input id="pingPong" type="checkbox">
+            <span>Ping-pong</span>
+          </label>
+          <div class="button-row">
+            <button id="playPause" type="button">Pause</button>
+            <button id="restart" type="button">Restart</button>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Export</h2>
+          <button id="downloadWeb" type="button">Download Web HTML</button>
+          <button id="downloadFrame" type="button">Download Current PNG</button>
+          <button id="recordWebm" type="button">Record WebM</button>
+        </section>
+      </aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
